@@ -90,6 +90,16 @@
   "image_note": "HDMI frame from the real board: test cartridge, Graphics I mode"
  },
  {
+  "name": "Nintendo Entertainment System",
+  "system": "Nintendo 8-bit",
+  "repo": "mistang-core-nes",
+  "origin": "NES_MiSTer (6502, PPU, APU, DMA) with an NROM cartridge board and a new Tang top level",
+  "state": "sim",
+  "verified": "The upstream console logic fits the Tang Nano 20K (about 7 000 LUT4) and meets timing. In simulation the whole 256x240 frame of an original test cartridge equals an independent render exactly, with the controller button held and released. On the board the clock locks and frames run, but the capture does not match the reference (a torn picture, cause not found), so the board result is not confirmed. Only mapper 0, no sound output, no SD loading.",
+  "image": "img/core-nes-sim.png",
+  "image_note": "Frame from simulation, equal to the reference render (not a board capture)"
+ },
+ {
   "name": "Commodore VIC-20",
   "system": "Commodore computer",
   "repo": "mistang-core-vic20",

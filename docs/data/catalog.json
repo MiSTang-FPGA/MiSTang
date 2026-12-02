@@ -4288,8 +4288,9 @@
   "tier": "idea",
   "source": "list",
   "link_is_search": true,
-  "note": "From the project list; not assessed yet. Link is a GitHub search, not a repository.",
-  "id": "list-decvt52"
+  "note": "MiSTang VT52 for Tang Nano 20K: routed bitstream; UART, PS/2, text rendering and scrolling checked in simulation. Board test pending.",
+  "id": "list-decvt52",
+  "mistang": "https://github.com/MiSTang-FPGA/mistang-core-vt52"
  },
  {
   "name": "Degauss",
@@ -5896,8 +5897,9 @@
   "tier": "idea",
   "source": "list",
   "link_is_search": false,
-  "note": "From the project list; not assessed yet. Link from the list, not re-checked.",
-  "id": "list-vt52mister"
+  "note": "MiSTang VT52 for Tang Nano 20K: routed bitstream; UART, PS/2, text rendering and scrolling checked in simulation. Board test pending.",
+  "id": "list-vt52mister",
+  "mistang": "https://github.com/MiSTang-FPGA/mistang-core-vt52"
  },
  {
   "name": "Waldorf microQ",

@@ -118,5 +118,15 @@
   "verified": "Scaffold only: upstream HDL and a porting audit. Nothing synthesised for the GW2AR-18 yet. No screenshot until a frame exists.",
   "image": "",
   "image_note": ""
+ },
+ {
+  "name": "DEC VT52",
+  "system": "Serial video terminal",
+  "repo": "mistang-core-vt52",
+  "origin": "Port of VT52_MiSTer (Fred Van Eijk)",
+  "state": "sim",
+  "verified": "MiSTang VT52 for Tang Nano 20K: routed bitstream; UART, PS/2, text rendering and scrolling checked in simulation. Board test pending.",
+  "image": "",
+  "image_note": ""
  }
 ]

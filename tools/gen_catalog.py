@@ -90,6 +90,9 @@ if xp.exists():
                          tier='no' if heavy else 'idea', source='list', link_is_search=search,
                          note=('Too large for 20K LUT4 (estimate).' if heavy else 'From the project list; not assessed yet.') + (' Link is a GitHub search, not a repository.' if search else ' Link from the list, not re-checked.'),
                          id='list-' + norm(it['name'])))
+for c in uniq:
+    if c['id'] in ('list-decvt52', 'list-vt52mister'):
+        c.update(mistang='https://github.com/MiSTang-FPGA/mistang-core-vt52', note='MiSTang VT52 for Tang Nano 20K: routed bitstream; UART, PS/2, text rendering and scrolling checked in simulation. Board test pending.')
 order={'proven':0,'likely':1,'maybe':2,'idea':3,'no':4}
 uniq.sort(key=lambda c:(order[c['tier']],c['category'],c['name'].lower()))
 out.write_text(json.dumps(uniq,ensure_ascii=False,indent=1))
